@@ -1,2 +1,2 @@
-pytest==2.8.5
+pytest==9.0.3
 pytest-mpl==0.3
